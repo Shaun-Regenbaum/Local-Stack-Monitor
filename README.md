@@ -30,7 +30,7 @@ Requirements:
 - Xcode 15.0+
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Local-Stack-Monitor.git
+git clone https://github.com/Shaun-Regenbaum/Local-Stack-Monitor.git
 cd Local-Stack-Monitor/LocalStackMonitor
 open LocalStackMonitor.xcodeproj
 ```
